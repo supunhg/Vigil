@@ -1,2 +1,6 @@
 # Vigil
-A privacy-first, fully de-Googled web browser built from LibreWolf. Focused on security, transparency, and user control.
+
+A secure, privacy-oriented browser derived from LibreWolf.  
+Designed to remove all Google dependencies and maximize user protection.
+
+Work in progress.
